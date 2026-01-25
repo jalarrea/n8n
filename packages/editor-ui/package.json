@@ -62,7 +62,7 @@
     "@vue/eslint-config-standard": "^5.0.1",
     "@vue/eslint-config-typescript": "^7.0.0",
     "@vue/test-utils": "^1.0.3",
-    "axios": "^0.21.1",
+    "axios": "^0.30.2",
     "babel-core": "7.0.0-bridge.0",
     "babel-eslint": "^10.0.1",
     "cross-env": "^7.0.2",
@@ -98,7 +98,7 @@
     "vue-json-pretty": "1.7.1",
     "vue-prism-editor": "^0.3.0",
     "vue-router": "^3.0.6",
-    "vue-template-compiler": "~2.6.11",
+    "vue-template-compiler": "~2.7.16",
     "vue-typed-mixins": "^0.2.0",
     "vue2-touch-events": "^3.2.1",
     "vuex": "^3.1.1"
